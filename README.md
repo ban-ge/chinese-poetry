@@ -4,7 +4,7 @@
 
 当前收录 **2,434 条诗文、4 组合集、223 条诗人时间线**。作品包括诗、词、散曲、辞赋与文言文，覆盖教材选篇和课外拓展。条数按作品版本计算，同一篇名可能对应不同作者或选段。
 
-[诗文数据](data/poems.json) · [合集](data/collections.json) · [诗人时间线](data/poetTimelines.json) · [查询工具](poetry_store.py)
+[诗文数据](data/poems.json) · [合集](data/collections.json) · [诗人时间线](data/poetTimelines.json) · [查询工具](poetry_store.py) · [项目声明](#项目声明)
 
 ## 第一次使用
 
@@ -103,6 +103,41 @@ git diff --stat
 
 索引缺失或损坏时，可运行 `python3 poetry_store.py build` 从 `data/poems.json` 重新生成。直接修改 SQLite 的内容会在重建时丢失。
 
-## 数据使用
+## 项目声明
 
-教材定位与选目链接用于查证具体版本。正文、注释、译文、赏析和第三方资料的权利归各自权利人所有，使用或再分发前请确认适用条件。提交校勘问题时请附作品 ID、当前文字、建议文字和可核查的出处。
+本项目整理中国古诗文及相关资料，供学习、教学、研究和应用开发使用。
+
+### 数据来源
+
+整理与校订过程中参考了[国家中小学智慧教育平台](https://basic.smartedu.cn/)上的统编语文教材，以及[古文岛](https://www.guwendao.net/)、[百度汉语](https://hanyu.baidu.com/)、[百度百科](https://baike.baidu.com/)、[维基文库](https://zh.wikisource.org/)等公开资料。
+
+各篇参考来源有所不同。查阅具体版本时，可按记录中的 `textbook_refs`、`textbook_citations`、`verification_source` 和 `supplement_source` 追溯教材页码、引用范围及补录依据。部分记录的来源信息尚不完整。
+
+### 版权与许可
+
+**代码和数据分别适用以下条款。**
+
+| 内容 | 适用范围与使用条件 |
+| --- | --- |
+| Python 工具与测试代码 | 采用 [MIT 许可证](LICENSE)。复制或分发代码及其实质性部分时，请保留版权和许可声明。 |
+| 项目自主整理且有权授权的部分 | 在项目享有权利的范围内，原创的选编、编排及标注采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。允许复制、改编及商业使用，须注明来源、提供许可链接并标明所作修改。 |
+| 已进入公共领域的古诗文原作 | 项目不对原作主张专有权利。现代整理本中的新增内容可能另受保护。 |
+| 第三方译文、注释、赏析及其他资料 | 权利归原作者或相关权利人所有。上述 MIT 和 CC BY 4.0 许可不覆盖这些内容。使用或再分发前请核实适用条款，必要时取得授权。 |
+
+同一条记录可能包含不同权利来源的内容。公开可访问或标注“已核实”均不代表整条记录已获自由再分发授权。
+
+自主整理部分的署名示例如下，可按实际使用情况修改。
+
+> 来源：[ban-ge/chinese-poetry](https://github.com/ban-ge/chinese-poetry)，依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。修改说明：节选并调整字段顺序。
+
+### 免责声明
+
+古诗文不同版本在选段、用字、断句和标点上可能存在差异。项目不保证资料完整或无误。涉及教学、考试或默写时，请以适用的现行教材及考试要求为准。所列平台与出版机构仅供来源查证，本项目不代表这些机构，也未获其官方背书。
+
+### 权利反馈
+
+如认为某项内容侵犯了您的权益，请通过 [GitHub Issues](https://github.com/ban-ge/chinese-poetry/issues) 提供作品 ID 或文件位置、涉及的字段及可公开查证的权属依据。请勿在公开讨论中上传身份证件、私人联系方式或未脱敏的授权文件。维护者将核查并酌情更正、补充署名或移除相关内容。
+
+### 参与贡献
+
+欢迎通过 [Issues](https://github.com/ban-ge/chinese-poetry/issues) 或 [Pull Requests](https://github.com/ban-ge/chinese-poetry/pulls) 提交校勘建议、资料补充和工具改进。校勘时请附作品 ID、当前文字、建议文字和可核查的出处。涉及教材时，请尽量注明版次、册次与页码。请仅提交有权分享的内容，并注明来源及许可条件。
